@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/layouts/adminlayout.tsx","./src/components/shared/privateroute.tsx","./src/hooks/useauth.ts","./src/lib/api.ts","./src/lib/supabase.ts","./src/routes/login/loginpage.tsx","./src/routes/super-admin/tenantspage.tsx","./src/store/auth.store.ts","./src/types/api.ts"],"version":"5.9.3"}
